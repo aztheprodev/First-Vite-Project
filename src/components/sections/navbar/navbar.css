@@ -1,0 +1,59 @@
+header {
+    height: 70px;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    align-items: center;
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+
+    
+}
+
+.logo {
+    text-decoration: none;
+    color: #263238;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 24px;
+    height: 24px;
+    /* background: #4caf50;
+    border-radius: 6px; */
+
+    /* position: relative; */
+}
+
+nav {
+    display: flex;
+    gap:30px;
+    align-items: center;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    
+}
+
+.register-btn {
+    background: #4caf50;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 4px;
+
+}
+
+.register-btn:hover {
+    background: #3f9e44;
+}
